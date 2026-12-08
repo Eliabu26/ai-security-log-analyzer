@@ -221,3 +221,15 @@ __marimo__/
 
 # Streamlit
 .streamlit/secrets.toml
+
+
+# Lab 7 - Sensitive files and generated outputs
+.env.*
+!.env.example
+ssh_auth_log.txt
+security_log.csv
+results.csv
+results.json
+diagnostic.csv
+diagnostic.json
+rule.txt

@@ -41,3 +41,50 @@ AI-generated detection rules require human review and validation before deployme
 
 ## License
 This project is licensed under the MIT License.
+
+
+## Lab 7 - AI-Powered Security Automation Capstone
+
+This capstone extends Labs 5 and 6 into a standalone
+command-line security log triage application.
+
+### New Features
+
+- Command-line interface using argparse.
+- Secure API configuration using environment variables.
+- Automated security log classification.
+- CSV and JSON output generation.
+- AI-generated Sigma detection rules.
+- Prompt injection defenses.
+- Automated unit testing using pytest.
+- Static security analysis using Semgrep.
+- Continuous integration using GitHub Actions.
+
+### Testing and Security Validation
+
+- All five unit tests passed successfully.
+- Semgrep scanned the main Python application using
+  290 rules and reported zero findings.
+- Successfully analyzed 20 SSH log entries.
+- Identified 14 benign and 6 suspicious entries.
+
+### Running the CLI
+
+Install dependencies:
+
+    pip install -r requirements.txt
+
+Display available command-line options:
+
+    python logtriage.py --help
+
+Run automated tests:
+
+    python -m pytest -v test_logtriage.py
+
+Run static security analysis:
+
+    semgrep scan --config auto logtriage.py
+
+AI-generated findings and detection rules require
+human review before deployment.
